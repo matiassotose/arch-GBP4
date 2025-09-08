@@ -1,0 +1,7 @@
+**/*.key
+**/*.pem
+**/.env
+**/.env.*
+**/system/networkmanager/system-connections/*
+**/ssh/*
+**/.ssh/*

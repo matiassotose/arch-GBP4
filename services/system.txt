@@ -1,0 +1,53 @@
+# system: enabled services
+bluetooth.service enabled
+containerd.service enabled
+docker.service enabled
+getty@.service enabled
+ionsound.service enabled
+ionsoundsleep.service enabled
+iwd.service enabled
+sddm.service enabled
+systemd-network-generator.service enabled
+systemd-networkd-wait-online.service enabled
+systemd-networkd.service enabled
+systemd-resolved.service enabled
+systemd-timesyncd.service enabled
+tailscaled.service enabled
+ 
+14 unit
+
+# system: running services
+bluetooth.service
+containerd.service
+dbus-broker.service
+docker.service
+iwd.service
+polkit.service
+power-profiles-daemon.service
+rtkit-daemon.service
+sddm.service
+systemd-journald.service
+systemd-logind.service
+systemd-networkd.service
+systemd-resolved.service
+systemd-timesyncd.service
+systemd-udevd.service
+systemd-userdbd.service
+tailscaled.service
+upower.service
+user@1000.service
+
+Legend:
+ACTIVE
+SUB
+
+19
+
+# system: enabled timers
+fstrim.timer enabled
+ 
+1 unit
+
+# system: running timers
+
+0
