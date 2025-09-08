@@ -1,0 +1,5 @@
+.config/hypr/
+.config/waybar/
+.config/wofi/
+.config/kitty/
+.zshrc
