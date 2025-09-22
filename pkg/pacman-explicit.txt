@@ -4,10 +4,12 @@ base
 base-devel
 bluez
 bluez-utils
+bridge-utils
 brightnessctl
 cliphist
 dhcp
 discord
+dnsmasq
 docker
 docker-compose
 dunst
@@ -22,6 +24,7 @@ hypridle
 hyprland
 hyprlock
 hyprpicker
+inetutils
 intel-media-driver
 intel-ucode
 iwd
@@ -40,6 +43,7 @@ nmap
 nomad
 nwg-look
 obsidian
+openbsd-netcat
 openssh
 openvpn
 pamixer
@@ -47,10 +51,13 @@ pavucontrol
 polkit-kde-agent
 power-profiles-daemon
 pulseaudio
+qemu-desktop
+qemu-full
 qt5-wayland
 qt5ct
 qt6-wayland
 qt6ct
+rsync
 sddm
 slurp
 smartmontools
@@ -71,6 +78,8 @@ ttf-jetbrains-mono-nerd
 ttf-nerd-fonts-symbols
 ttf-nerd-fonts-symbols-mono
 uwsm
+virt-manager
+virt-viewer
 vulkan-intel
 vulkan-nouveau
 vulkan-radeon

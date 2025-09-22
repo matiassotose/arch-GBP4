@@ -6,13 +6,13 @@ xdg-user-dirs-update.service enabled
 
 # user: running services
 at-spi-dbus-bus.service
-dbus-:1.21-org.a11y.atspi.Registry@0.service
+dbus-:1.22-org.a11y.atspi.Registry@0.service
 dbus-broker.service
 dconf.service
 gvfs-daemon.service
 pipewire.service
 pulseaudio.service
-wayland-session-bindpid@1047.service
+wayland-session-bindpid@1764.service
 wayland-wm@hyprland.desktop.service
 wireplumber.service
 xdg-desktop-portal-hyprland.service

@@ -6,6 +6,7 @@ getty@.service enabled
 ionsound.service enabled
 ionsoundsleep.service enabled
 iwd.service enabled
+libvirtd.service enabled
 sddm.service enabled
 systemd-network-generator.service enabled
 systemd-networkd-wait-online.service enabled
@@ -14,7 +15,7 @@ systemd-resolved.service enabled
 systemd-timesyncd.service enabled
 tailscaled.service enabled
  
-14 unit
+15 unit
 
 # system: running services
 bluetooth.service
@@ -28,13 +29,13 @@ rtkit-daemon.service
 sddm.service
 systemd-journald.service
 systemd-logind.service
+systemd-machined.service
 systemd-networkd.service
 systemd-resolved.service
 systemd-timesyncd.service
 systemd-udevd.service
 systemd-userdbd.service
 tailscaled.service
-upower.service
 user@1000.service
 
 Legend:
@@ -45,8 +46,9 @@ SUB
 
 # system: enabled timers
 fstrim.timer enabled
+powerprofile-auto.timer enabled
  
-1 unit
+2 unit
 
 # system: running timers
 
